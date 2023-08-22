@@ -1,6 +1,6 @@
 # Data collect
 
-- **HMCScanner:** HMC Scanner is a Java program that uses SSH to connect to an HMC. It downloads the system configuration
+- **[HMCScanner](https://www.ibm.com/support/pages/hmc-scanner-power-server-config-and-performance-stats):** HMC Scanner is a Java program that uses SSH to connect to an HMC. It downloads the system configuration
 and produces a single Excel spreadsheet that contains the configuration of servers and LPARs.
 - **PART:** Provides performance reports with suggestions for making configuration changes to the environment and helps to
 identify areas for further investigation. The reports are based on the key performance metrics of various partition
