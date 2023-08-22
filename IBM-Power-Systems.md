@@ -19,8 +19,8 @@ systems, devices and adapters.
 # Profile types and architecture
 
 ## CPU
-- **Dedicated** -> The PU is assigned to the LPAR in the Shared Processor Pool.
-- **Dedicated Donating** -> Flexibility to donate idle or spare processors owned by a dedicated LPAR to a shared processor pool.
+- **Dedicated:** The PU is assigned to the LPAR in the Shared Processor Pool.
+- **Dedicated Donating:** Flexibility to donate idle or spare processors owned by a dedicated LPAR to a shared processor pool.
 - **Shared Uncapped:**
 	- Processing Units (PU):
 		- Configure the desired number of Processing Units (PUs) to support average off-peak utilization +20%.
