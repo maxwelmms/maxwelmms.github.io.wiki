@@ -43,5 +43,5 @@ systems, devices and adapters.
 Logical Partitioning.
 - **Desired Proc:** Number of virtual processors allocated to a given LPAR to cover processing spikes. The number of additional vCPUs will
 be borrowed from the Shared Processor Pool. (SPP)
-	- **SMT:** The number of "threads" (Simultaneous Multi-Thread) is multiplied with the number of virtual processors allocated,
+- **SMT:** The number of "threads" (Simultaneous Multi-Thread) is multiplied with the number of virtual processors allocated,
 generating the "Logical CPUs”. The load in the Logical CPUs should be considered in case of EC or VP changes.
