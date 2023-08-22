@@ -38,10 +38,10 @@ systems, devices and adapters.
 	- All client LPARs are weighted equally, and the recommendation is to prioritize loans in the SPP.
 	- Example: VIOS=255 / PRD=180-200 / QAS,DEV=128-160.
 - **Entitlement:**
-	- Desired: Number of processors allocated to a given LPAR.
-	- Max: Maximum number of processors that can be dynamically adjusted through a procedure via HMC (DLPAR), Dynamic
+	- **Desired:** Number of processors allocated to a given LPAR.
+	- **Max**: Maximum number of processors that can be dynamically adjusted through a procedure via HMC (DLPAR), Dynamic
 Logical Partitioning.
-- **Desired Processor SMT:** Number of virtual processors allocated to a given LPAR to cover processing spikes. The number of additional vCPUs will
+- **Desired Proc:** Number of virtual processors allocated to a given LPAR to cover processing spikes. The number of additional vCPUs will
 be borrowed from the Shared Processor Pool. (SPP)
-	- The number of "threads" (Simultaneous Multi-Thread) is multiplied with the number of virtual processors allocated,
+	- **SMT:** The number of "threads" (Simultaneous Multi-Thread) is multiplied with the number of virtual processors allocated,
 generating the "Logical CPUs”. The load in the Logical CPUs should be considered in case of EC or VP changes.
