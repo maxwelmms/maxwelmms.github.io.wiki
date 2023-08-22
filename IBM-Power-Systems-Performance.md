@@ -11,5 +11,5 @@ systems, devices and adapters.
 - **NMON:** System performance tool for measurement analysis.
 
 Ref:
-[MDS (Microcode Discovery Service)](https://esupport.ibm.com/customercare/mds/)
-[FLRT (Fix Level Recommendation Tool)](https://esupport.ibm.com/customercare/flrt/home)
+- [MDS (Microcode Discovery Service)](https://esupport.ibm.com/customercare/mds/)
+- [FLRT (Fix Level Recommendation Tool)](https://esupport.ibm.com/customercare/flrt/home)
