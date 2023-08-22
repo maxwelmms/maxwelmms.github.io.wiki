@@ -64,13 +64,13 @@ All size and free space values displayed by this command are in megabytes.
 
 **EXAMPLES**
 
-	“List current HMC file system disk space usage information: 
+	#List current HMC file system disk space usage information: 
 	lshmcfs
-	List HMC file system disk space usage information if temporary HMC files which have not been modified during the last 2 days (48 hours) were removed: 
+	#List HMC file system disk space usage information if temporary HMC files which have not been modified during the last 2 days (48 hours) were removed: 
 	lshmcfs -o c -d 2
-	List HMC file system disk space usage information if all temporary HMC files, except the trace and log files that are in use, were removed: 
+	#List HMC file system disk space usage information if all temporary HMC files, except the trace and log files that are in use, were removed: 
 	lshmcfs -o c -d 0
-	List HMC file system disk space usage information if temporary HMC files were removed to free up to 100 MB in each file system: 
+	#List HMC file system disk space usage information if temporary HMC files were removed to free up to 100 MB in each file system: 
 	lshmcfs -o c -s 100
 
 
