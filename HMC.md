@@ -42,13 +42,13 @@ This command can free up space in the following file systems: **/var**, **/var/h
 
  **EXAMPLES**
 
-	“Remove temporary HMC files which have not been modified during the last day (24 hours) from all file systems: 
+	#Remove temporary HMC files which have not been modified during the last day (24 hours) from all file systems: 
 	chhmcfs -o f -d 1
-	Remove all temporary HMC files from all file systems: 
+	#Remove all temporary HMC files from all file systems: 
 	chhmcfs -o f -d 0
-	Remove temporary HMC files which have not been modified during the last 36 hours from the /var file system: 
+	#Remove temporary HMC files which have not been modified during the last 36 hours from the /var file system: 
 	chhmcfs -o f -h 36 -f /var
-	Remove temporary HMC files from the /dump file system to free up to 100 MB: 
+	#Remove temporary HMC files from the /dump file system to free up to 100 MB: 
 	chhmcfs -o f -s 100 -f /dump
 
 
