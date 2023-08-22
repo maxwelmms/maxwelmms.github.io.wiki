@@ -28,7 +28,7 @@ systems, devices and adapters.
 		- Configure enough Virtual Processors (VPs) to handle processing spikes.
 - **Shared Capped:**
 	- Processing Units (PU):
-		-Configure the number of Processing Units (PU) for peak times + 20%.
+		- Configure the number of Processing Units (PU) for peak times + 20%.
 	- Virtual Processor (VP):
 		- Set desired Virtual Processors (VPs) to the next integer after the number of Processing Units (PUs).
 - **Both:**
